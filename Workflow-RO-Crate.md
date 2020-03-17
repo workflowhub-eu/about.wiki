@@ -4,16 +4,13 @@
 
 *Please note* this is a draft spec and subject to change. Please leave any suggestions and comments here: https://github.com/seek4science/seek/issues/183 
 
-<!-- {:toc}-->
-
-_Workflow RO Crates_ are a specialization of [_RO Crate_](https://researchobject.github.io/ro-crate/) for packaging an 
-executable workflow with all necessary documentation.
+_Workflow RO Crates_ are a specialization of [_RO Crate_](https://researchobject.github.io/ro-crate/) for packaging an executable workflow with all necessary documentation. It is aligned with, and intends to strictly extend, the more general [BioSchemas Workflow profile](https://bioschemas.org/profiles/Workflow/0.3-DRAFT-2020_03_03/). 
 
 The Workflow Hub uses _Workflow RO Crates_ as an exchange format for users to upload a packaged workflow. 
 
 ## Concepts
 
-This section uses terminology from the [RO Crate 1.0 specification](https://researchobject.github.io/ro-crate/1.0/).
+This section uses terminology from the [RO Crate 1.0 specification](https://w3id.org/ro/crate/1.0).
 
 ### Main Workflow
 
