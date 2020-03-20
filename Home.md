@@ -6,4 +6,5 @@ This is the wiki for the [WorkflowHub](https://workflowhub.eu/) project. Feel fr
 * **Source**: [seek4science/seek](https://github.com/seek4science/seek/tree/workflow) branch `workflow`
 * **Tasks**: <https://github.com/seek4science/seek/projects/3>
 * **Slack chat**:  [#workflows on seek4science.slack.com](https://seek4science.slack.com/archives/CPLLVV94L) ([join](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw))
-* **Code of Conduct**: https://github.com/workflowhub-eu/about/blob/master/CODE_OF_CONDUCT.md
+
+This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blob/master/CODE_OF_CONDUCT.md) to ensure interactions are friendly, respectful and inclusive.
