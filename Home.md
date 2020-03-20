@@ -5,3 +5,4 @@ This is the wiki for the [WorkflowHub](https://workflowhub.eu/) project. Feel fr
 * **Dev instance** (minimal viable product): <https://dev.workflowhub.eu/>
 * **Source**: [seek4science/seek](https://github.com/seek4science/seek/tree/workflow) branch `workflow`
 * **Tasks**: <https://github.com/seek4science/seek/projects/3>
+* **Slack chat**:  [#workflows on seek4science.slack.com](https://seek4science.slack.com/archives/CPLLVV94L) ([join](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw))
