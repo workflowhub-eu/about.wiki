@@ -6,7 +6,39 @@ This is the wiki for the [WorkflowHub](https://workflowhub.eu/) project. Feel fr
 * **Source**: [seek4science/seek](https://github.com/seek4science/seek/tree/workflow) branch `workflow`
 * **Tasks**: <https://github.com/seek4science/seek/projects/3>
 * **Slack chat**:  [#workflows on seek4science.slack.com](https://seek4science.slack.com/archives/CPLLVV94L) ([join](https://join.slack.com/t/seek4science/shared_invite/zt-csqh94qb-kf~kFbZxuHl1Hpxhbc8avw))
-* **Google Drive**: <https://drive.google.com/drive/folders/1_bZ63W4oRtWL5OnWJNYvE4u3A27VyGGe>
+* [Google Drive](https://drive.google.com/drive/folders/1_bZ63W4oRtWL5OnWJNYvE4u3A27VyGGe)
  (to request write-access, ask in Slack channel) 
+* [Introduction slides](https://drive.google.com/open?id=1hfBAjjRnL9jGoxHEvq66Wo-wuKqouR3C), Carole Goble 2020-03-25
+
 
 This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blob/master/CODE_OF_CONDUCT.md) to ensure interactions are friendly, respectful and inclusive.
+
+## Regular meeting: "Workflow Hub Club"
+
+Anyone is welcome to join the weekly _Workflow Hub Club_ calls using Zoom.
+
+* When: Wednesdays 10:00 GMT / 11:00 CET
+* Agenda/telcon details: <https://s.apache.org/workflowhub-minutes>
+
+## Planning documents
+
+These planning documents are from the Google Drive. Check their edit history, these may be incomplete or drafts.
+
+* [Methods of submitting to Workflow Hub](https://docs.google.com/document/d/1UdjAcnSR3yDepvoY9wA02M9tUB0sTpg3NyijxR-Vago)
+* [Workflow Hub User Requirements](https://docs.google.com/document/d/16ARnaWhmONUJROdauHFvmAV_qHGJ_L4dEwM6XWRb6gE/edit#heading=h.bzug3s472cs8)
+* [Minimal Viable Product]https://docs.google.com/document/d/14xlDgezlXr5suzZfbTkLeFj7fhv6YZ4W9AsGwq4-SwQ) - leading to https://dev.workflowhub.eu/
+* [Minimum Information for the Registration of a Computational Workflow (MIRCW)](https://docs.google.com/document/d/1v-NPWfVK5hrkoekIoWUMSzk1m8x6yqW6D3waB0QsNJM) lead to [Workflow RO-Crate](https://github.com/workflowhub-eu/about/wiki/Workflow-RO-Crate)
+
+## Related resources
+
+* [SEEK](https://seek4science.org/) is the underlying platform used by the Workflow Hub
+* [RO Crate](https://w3id.org/ro/crate/1.0/) is a metadata/packaging mechanism, used by Workflow Hub for exchange of workflows
+* [Common Workflow Langauge](https://www.commonwl.org/) (CWL) is an executable workflow language, which Workflow Hub use primarily for descriptive functions
+
+## Workflow repositories
+
+Workflow Hub intends to harvest workflows from existing workflow repositories, including:
+
+* [myExperiment](https://myexperiment.org/) was a workflow repository that inspired Workflow Hub
+* [nf-core](https://nf-co.re/) - a community-developed colletions of bioinformatics workflows for [Nextflow](nextflow.io/)
+* <https://usegalaxy.eu/>
