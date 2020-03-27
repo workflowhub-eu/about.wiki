@@ -27,13 +27,15 @@ These planning documents are from the [Workflow Hub Google Drive](https://drive.
 * [Methods of submitting to Workflow Hub](https://docs.google.com/document/d/1UdjAcnSR3yDepvoY9wA02M9tUB0sTpg3NyijxR-Vago)
 * [Workflow Hub User Requirements](https://docs.google.com/document/d/16ARnaWhmONUJROdauHFvmAV_qHGJ_L4dEwM6XWRb6gE/edit#heading=h.bzug3s472cs8)
 * [Minimal Viable Product](https://docs.google.com/document/d/14xlDgezlXr5suzZfbTkLeFj7fhv6YZ4W9AsGwq4-SwQ) - leading to <https://dev.workflowhub.eu/>
-* [Minimum Information for the Registration of a Computational Workflow (MIRCW)](https://docs.google.com/document/d/1v-NPWfVK5hrkoekIoWUMSzk1m8x6yqW6D3waB0QsNJM) lead to [Workflow RO-Crate](https://github.com/workflowhub-eu/about/wiki/Workflow-RO-Crate)
-* [Workflow RO-Crate](https://github.com/workflowhub-eu/about/wiki/Workflow-RO-Crate)
+* [Minimum Information for the Registration of a Computational Workflow (MIRCW)](https://docs.google.com/document/d/1v-NPWfVK5hrkoekIoWUMSzk1m8x6yqW6D3waB0QsNJM) lead to _Workflow RO-Crate_
+* [Workflow RO-Crate](https://github.com/workflowhub-eu/about/wiki/Workflow-RO-Crate) a profile of _RO-Crate_ for exchange of workflows with WorkflowHub; based on _BioSchemas Workflows_ profile
+* [Primer on standards for workflow packaging and metadata](https://docs.google.com/document/d/1XREgfYNi7l4HbdrnXBs7Uv1tMH2AiR435SKjisu4l30/edit#) _draft_
 
 ## Related resources
 
 * [SEEK](https://seek4science.org/) is the underlying platform used by the Workflow Hub
 * [RO Crate](https://w3id.org/ro/crate/1.0/) is a metadata/packaging mechanism, used by Workflow Hub for exchange of workflows
+* [BioSchemas Workflows](https://bioschemas.org/profiles/Workflow/0.3-DRAFT-2020_03_03/) - a suggested new `schema.org` type for describing computational workflows
 * [Common Workflow Langauge](https://www.commonwl.org/) (CWL) is an executable workflow language, which Workflow Hub use primarily for descriptive functions
 
 ## Workflow repositories
