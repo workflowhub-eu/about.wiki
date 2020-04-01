@@ -1,1 +1,0 @@
-## This page will describe for to upload workflow types
