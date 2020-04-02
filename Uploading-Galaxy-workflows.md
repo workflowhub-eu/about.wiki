@@ -1,3 +1,15 @@
-# This page will describe how to register Galaxy workflows
+## 1. Select create workflow
 
-![Create workflow diagram](https://drive.google.com/open?id=1PmuUbdhSQ5AQNEEoZEiOd3dnZ8Jar3hn)
+[[images/create-workflow.PNG]]
+
+## 2. Choose file to upload
+
+* Choose "Local file"
+* Choose your local file
+* Specify the workflow type as "Galaxy"
+* Click "Upload and save"
+
+[[images/upload-workflow.PNG]]
+
+## 3. Enter details of the workflow
+
