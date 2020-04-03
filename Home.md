@@ -13,6 +13,18 @@ This is the wiki for the [WorkflowHub](https://workflowhub.eu/) project. Feel fr
 
 This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blob/master/CODE_OF_CONDUCT.md) to ensure interactions are friendly, respectful and inclusive.
 
+## COVID-19 BioHackathon (2020-04-05 / 2020-04-11)
+
+Workflow Hub is one of the [topics](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub) at the [Virtual COVID-19 BioHackathon](https://github.com/virtual-biohackathons/covid-19-bh20/):
+
+> This topic proposes to set up an early pre-production instance of the Workflow Hub, covid19.workflowhub.eu, to be a registry that gather the COVID-19 workflows and their metadata. Part of the tasks here is also to curate the existing workflows and help making them interoperable, reusable and reproducible.
+
+> The curated metadata will be in a FAIR format based on RO-Crate and BioSchemas annotations and maintained separate from the Workflow Hub; where possible contributed back to the workflow's origin GitHub repositories.
+
+Anyone is welcome to join!
+
+* https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub
+
 ## Regular meeting: "Workflow Hub Club"
 
 Anyone is welcome to join the weekly _Workflow Hub Club_ calls using Zoom.
