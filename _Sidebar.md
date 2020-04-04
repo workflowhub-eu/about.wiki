@@ -1,2 +1,3 @@
-* [Home](./Home)
-* [Registering and uploading workflows](./Registering-and-uploading-workflows)
+[Home](./Home)
+
+[Registering workflows](./Registering-and-uploading-workflows)
