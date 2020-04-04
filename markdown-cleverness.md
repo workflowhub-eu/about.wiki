@@ -8,9 +8,3 @@
      * With some
      * Sub bullets
 </details>
-
-<<[Home.md]
-
-{{Home.md}}
-
-<!-- include ./Home.md -->
