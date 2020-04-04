@@ -1,1 +1,1 @@
-1. [About](./Home.md)
+1. [About](./Home)
