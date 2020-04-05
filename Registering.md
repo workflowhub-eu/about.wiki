@@ -1,0 +1,23 @@
+In order to register yourself in WorkflowHub, you need to click Register button in the top right hand corner of WorkflowHub.
+
+It will take you to a screen where you need provide
+
+* A Login name (can be your real name, or another appropriate name
+* An email address
+* A password for your account When complete click the Register button in the bottom left hand corner.
+
+
+
+You will then be taken to a screen where you will enter further information. We require the following information:
+
+* First Name
+* Last Name
+* Your email address, which should be automatically populated from the previous screen.
+
+It is recommended that you also add
+
+* ORCID ID - if you do not have an ORCID you will need to register for one here http://orcid.org/
+
+Information that is required is indicated with a red star.
+
+If your project is already in WorkflowHub please select it from the dropdown menu. If your institute is already in WorkflowHub please select it from the dropdown menu.

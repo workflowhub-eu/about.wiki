@@ -1,8 +1,11 @@
-## 1. Select create workflow
+<details>
+<summary>Select create workflow</summary>
 
 [[images/create-workflow.PNG]]
+</details>
 
-## 2. Choose file to upload
+<details>
+<summary>Choose file to upload</summary>
 
 * Select "Local file"
 * Choose your local file
@@ -10,15 +13,20 @@
 * Click "Upload and save"
 
 [[images/upload-workflow.PNG]]
+</details>
 
-## 3. Enter details of the workflow
+<details>
+<summary>Enter details of the workflow</summary>
 
 [[images/galaxy-workflow-metadata-1.PNG]]
 
 [[images/galaxy-workflow-metadata-2.PNG]]
 
 [[images/galaxy-workflow-metadata-3.PNG]]
+</details>
 
-## 4. Check the uploaded workflow
+<details>
+<summary>Check the uploaded workflow</summary>
 
 [[images/uploaded-galaxy-workflow.PNG]]
+</details>
