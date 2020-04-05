@@ -1,12 +1,14 @@
 In order to register yourself in WorkflowHub, you need to click Register button in the top right hand corner of WorkflowHub.
 
+[[images/register-1.PNG]]
+
 It will take you to a screen where you need provide
 
 * A Login name (can be your real name, or another appropriate name
 * An email address
 * A password for your account When complete click the Register button in the bottom left hand corner.
 
-
+[[images/register-2.PNG]]
 
 You will then be taken to a screen where you will enter further information. We require the following information:
 
@@ -21,3 +23,5 @@ It is recommended that you also add
 Information that is required is indicated with a red star.
 
 If your project is already in WorkflowHub please select it from the dropdown menu. If your institute is already in WorkflowHub please select it from the dropdown menu.
+
+[[images/register-3.PNG]]
