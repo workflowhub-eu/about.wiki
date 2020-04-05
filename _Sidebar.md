@@ -1,4 +1,5 @@
 * [Home](./Home)
 * [Registering](./Registering)
+* [Logging in](./Logging-in)
 * [Registering workflows](./Registering-and-uploading-workflows)
   * [Uploading Galaxy workflows](./Uploading-Galaxy-workflows)
