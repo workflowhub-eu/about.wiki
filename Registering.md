@@ -1,3 +1,7 @@
+> Which WorkflowHub instance?
+> * Use <https://dev.workflowhub.eu/> for testing - this testing instance may occasionally be wiped
+> * (TODO) Use <http://covid19.workflowhub.eu/> for long-lived workflow registrations - this will become the production instance
+
 In order to register yourself in WorkflowHub, you need to click Register button in the top right hand corner of WorkflowHub.
 
 [[images/register-1.PNG]]
