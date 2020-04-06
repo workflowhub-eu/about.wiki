@@ -2,7 +2,16 @@ This is the wiki for the [WorkflowHub](https://workflowhub.eu/) project. Feel fr
 
 This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blob/master/CODE_OF_CONDUCT.md) to ensure interactions are friendly, respectful and inclusive.
 
+## User Guide
+
+* [[What is WorkflowHub?]]
+* [[How to register and log in]]
+* [[How to find and retrieve workflow(s) from WorkflowHub]]
+* [[How to register your workflow(s) in WorkflowHub]]
+
+
 <details>
+
 <summary>Project resources</summary>
 
 * **Dev instance** (minimal viable product): <https://dev.workflowhub.eu/>
