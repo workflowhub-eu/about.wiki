@@ -9,6 +9,7 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 * [[How to find and retrieve workflow(s) from WorkflowHub]]
 * [[How to register your workflow(s) in WorkflowHub]]
 
+## Other resources
 
 <details>
 
