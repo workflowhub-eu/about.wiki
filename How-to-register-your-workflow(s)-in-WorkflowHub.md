@@ -1,4 +1,4 @@
-Before to register your workflows in WorkflowHub, make sure you have [logged in](How to register and log in),
+Before to register your workflows in WorkflowHub, make sure you have [[How to register and log in|logged in]].
 
 WorkflowHub allows the registration of workflows through **two options**, upload or referencing. **Upload** will store the workflow itself in the repository, whereas **referencing** will only link to it. There are benefits to both options, the first ensures that the workflow is still available even if the source disappears, the second links to a version which is always up to date with the latest modifications.
 
