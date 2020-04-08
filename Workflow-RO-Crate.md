@@ -127,6 +127,20 @@ To ensure compatibility, please include one of the following in the RO Crate met
   }
 }
 ```
+#### Snakemake
+```json
+{
+  "@id": "#snakemake",
+  "@type": "ComputerLanguage",
+  "name": "Snakemake",
+  "identifier": {
+    "@id": "https://doi.org/10.1093/bioinformatics/bts480"
+  },
+  "url": {
+    "@id": "https://snakemake.readthedocs.io"
+  }
+}
+```
 
 ### Supported Licenses
 
