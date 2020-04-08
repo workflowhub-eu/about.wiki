@@ -2,9 +2,11 @@ Before to register your workflows in WorkflowHub, make sure you have [[logged in
 
 WorkflowHub allows the registration of workflows through **two options**, upload or referencing. **Upload** will store the workflow itself in the repository, whereas **referencing** will only link to it. There are benefits to both options, the first ensures that the workflow is still available even if the source disappears, the second links to a version which is always up to date with the latest modifications.
 
-[[images/ug_link_to_wf_upload.PNG]]
+To create a workflow, you can either click on the "contribute" icon in the WorkflowHub homepage, or in the "Workflow" option of the "Create" menu from any page of the application.
 
-[[images/wh_menu_create.png]]
+[[images/ug_link_to_wf_upload.PNG|alt:welcome screen with links to workflow upload]]
+
+[[images/wh_menu_create.png|alt:creation menu]]
 
 <details>
 <summary>Prerequisites</summary>
