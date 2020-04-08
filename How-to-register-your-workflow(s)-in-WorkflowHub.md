@@ -4,6 +4,8 @@ WorkflowHub allows the registration of workflows through **two options**, upload
 
 [[images/ug_link_to_wf_upload.PNG]]
 
+[[images/wh_menu_create.png]]
+
 <details>
 <summary>Prerequisites</summary>
 
