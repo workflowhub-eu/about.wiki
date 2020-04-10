@@ -1,3 +1,4 @@
+### How to search for workflows
 You can find and retrieve any workflow from Workflow Hub by:
 * Clicking on the “Discover” icon in the main page
 
@@ -21,3 +22,9 @@ Workflows can be
 * Edited
 
 according to the associated sharing permission.
+
+
+### Filtering and sorting workflows
+You can refine and filter the result of your search by using the filter sidebar on the left.
+
+You can sort the result of your search by choosing a sorting criteria from the dropdown list shown in the upper right corner of your result page. 
