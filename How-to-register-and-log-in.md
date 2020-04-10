@@ -28,7 +28,7 @@ Information that is required is indicated with a red star.
 
 If your project is already in WorkflowHub please select it from the dropdown menu. If your institute is already in WorkflowHub please select it from the dropdown menu.
 
-[[images/register-3.PNG]]
-
 If you want to join an existing project in WorkflowHub that is not listed, then please select "Other" and provide the name of the project.
 If your institution is not listed, then please select "Other" and provide the name of your institution.
+
+[[images/register-3.PNG]]
