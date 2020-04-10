@@ -31,3 +31,5 @@ If your project is already in WorkflowHub please select it from the dropdown men
 If you don't join any listed project during registration, you can request to join a project or create your own project after the registration.  
 
 [[images/register-3.PNG]]
+
+After you have registered the rest of your information, you will need to activate your account. You will receive an email in the email account you have provided.
