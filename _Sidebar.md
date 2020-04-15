@@ -1,5 +1,6 @@
 * [Home](./Home)
 * [Registering](./How-to-register-and-log-in)
 * [Logging in](./Logging-in)
+* [Finding workflows](./How-to-find-and-retrieve-workflow%28s%29-from-WorkflowHub)
 * [Registering workflows](./How-to-register-your-workflow%28s%29-in-WorkflowHub)
   * [Uploading Galaxy workflows](./Uploading-Galaxy-workflows)
