@@ -16,8 +16,8 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 
 <summary>Project resources</summary>
 
-* **Preview instance** <https://covid19.workflowhub.eu/> (currently COVID-19-specific)
-* **Dev instance** (minimal viable product): <https://dev.workflowhub.eu/>
+* **Preview instance**: <https://covid19.workflowhub.eu/> (currently COVID-19-specific)
+* **Dev instance**: <https://dev.workflowhub.eu/> (minimal viable product)
 * **Source**: [seek4science/seek](https://github.com/seek4science/seek/tree/workflow) branch `workflow`
 * **Tasks**: <https://github.com/seek4science/seek/projects/3>
 * **Mailing list**: [`workflowhub😊elixir-europe.org`](https://lists.elixir-europe.org/mailman/listinfo/workflowhub_elixir-europe.org)
