@@ -1,3 +1,5 @@
+WorkflowHub allows the registration of workflows through **two options**, upload or referencing. **Upload** will store the workflow itself in the repository, whereas **referencing** will only link to it. There are benefits to both options, the first ensures that the workflow is still available even if the source disappears, the second links to a version which is always up to date with the latest modifications.
+
 <details>
 <summary>Select create workflow</summary>
 
