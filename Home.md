@@ -10,11 +10,7 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 * [[How to find and retrieve workflow(s) from WorkflowHub]]
 * [[How to register your workflow(s) in WorkflowHub]]
 
-## Other resources
-
-<details>
-
-<summary>Project resources</summary>
+## Project resources
 
 * **Preview instance**: <https://covid19.workflowhub.eu/> (currently COVID-19-specific)
 * **Dev instance**: <https://dev.workflowhub.eu/> (use for testing; occasionally wiped)
@@ -25,7 +21,8 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 * [Google Drive](https://drive.google.com/drive/folders/1_bZ63W4oRtWL5OnWJNYvE4u3A27VyGGe)
  (to request write-access, ask in Slack channel) 
 * [Workflow Hub Introduction slides](https://drive.google.com/open?id=1hfBAjjRnL9jGoxHEvq66Wo-wuKqouR3C), Carole Goble 2020-03-25
-</details>
+
+## Other resources
 
 <details>
 <summary>COVID-19 BioHackathon (2020-04-05 / 2020-04-11)</summary>
