@@ -42,7 +42,7 @@ You can register different types of workflows. The registration details vary wit
 
 After clicking on the "Contribute" icon or selecting "Create" and then "Workflow" from the navigation menu bar, you have 3 options for registering your workflow:
 * [By registering an existing Workflow RO Crate](./Registering-an-existing-Workflow-RO-Crate)
-* By registering a workflow, along with a diagram and abstract CWL
+* [By registering a workflow, along with a diagram and abstract CWL](./Registering-a-workflow,diagram-and-abstract-CWL)
 * [By registering just a workflow](./Registering-just-a-workflow)
 
 
