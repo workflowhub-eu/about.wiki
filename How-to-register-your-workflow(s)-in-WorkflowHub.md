@@ -31,4 +31,4 @@ After clicking on the "Contribute" icon or selecting "Create" and then "Workflow
 * [By registering just a workflow](./Registering-just-a-workflow)
 
 
-Select your favourite option and upload the required files or paste the required URL.
+For more information on the upload options, please go to the corresponding pages.
