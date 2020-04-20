@@ -4,4 +4,6 @@
 * [Joining a project](./How-to-join-a-project)
 * [Finding workflows](./How-to-find-and-retrieve-workflow%28s%29-from-WorkflowHub)
 * [Registering workflows](./How-to-register-your-workflow%28s%29-in-WorkflowHub)
-  * [Uploading Galaxy workflows](./Uploading-Galaxy-workflows)
+  * [By registering an existing Workflow RO Crate](./Registering-an-existing-Workflow-RO-Crate)
+  * [By registering a workflow, along with a diagram and abstract CWL](./Registering-a-workflow-with-a-diagram-and-abstract-CWL)
+  * [By registering just a workflow](./Registering-just-a-workflow)
