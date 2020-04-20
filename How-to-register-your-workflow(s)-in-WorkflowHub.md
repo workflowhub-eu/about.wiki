@@ -21,10 +21,10 @@ Following workflow types are tested to work well with Workflow Hub
 * Common Workflow Language (CWL)
 * Nextflow (.nf)
 * Galaxy (.ga)
-* SnakeMake
-* KNIME
+* SnakeMake (.snake)
+* KNIME (.knwf)
 
-It is also possible to upload workflows from another type (ex. bash scripts). These will be recognized as unknown workflow type. Note that at this moment only for CWL workflows it is possible to automatically generate a diagram.
+It is also possible to upload workflows from another type (for ex. bash scripts), these will be recognized as unknown workflow type. Note that at this moment only for CWL workflows it is possible to automatically generate a diagram.
 
 ### Uploading a workflow
 
@@ -33,6 +33,7 @@ After clicking on the "Contribute" icon or selecting "Create" and then "Workflow
   When you have created the workflow RO crate yourself, and want to upload it "as is".
 * [By registering a workflow, along with a diagram and abstract CWL](./Registering-a-workflow-with-a-diagram-and-abstract-CWL) \
   When you not only have a workflow file, but also a CWL abstract and/or a diagram you want to upload
-* [By registering just a workflow](./Registering-just-a-workflow)
+* [By registering just a workflow](./Registering-just-a-workflow) \
+  Use this option when your starting point is only a workflow file or a reference to a workflow.
 
 For more information on the upload options, please go to the corresponding pages.
