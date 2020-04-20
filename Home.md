@@ -22,6 +22,17 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
  (to request write-access, ask in Slack channel) 
 * [Workflow Hub Introduction slides](https://drive.google.com/open?id=1hfBAjjRnL9jGoxHEvq66Wo-wuKqouR3C), Carole Goble 2020-03-25
 
+
+<details>
+<summary>Regular meeting: "Workflow Hub Club"</summary>
+
+Anyone is welcome to join the weekly _Workflow Hub Club_ calls using Zoom.
+
+* When: Wednesdays 10:00 GMT / 11:00 CET
+* Agenda/telcon details: <https://s.apache.org/workflowhub-minutes>
+</details>
+
+
 ## Other resources
 
 <details>
@@ -36,15 +47,6 @@ Workflow Hub is one of the [topics](https://github.com/virtual-biohackathons/cov
 Anyone is welcome to join!
 
 * https://github.com/virtual-biohackathons/covid-19-bh20/wiki/Workflow-Hub
-</details>
-
-<details>
-<summary>Regular meeting: "Workflow Hub Club"</summary>
-
-Anyone is welcome to join the weekly _Workflow Hub Club_ calls using Zoom.
-
-* When: Wednesdays 10:00 GMT / 11:00 CET
-* Agenda/telcon details: <https://s.apache.org/workflowhub-minutes>
 </details>
 
 <details>
