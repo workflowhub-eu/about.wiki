@@ -26,7 +26,7 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 
 
 <details>
-<summary>Regular meeting: "Workflow Hub Club"</summary>
+<summary>Regular meeting: "Workflow Hub Club" (all welcome!)</summary>
 
 Anyone is welcome to join the weekly _Workflow Hub Club_ calls using Zoom.
 
