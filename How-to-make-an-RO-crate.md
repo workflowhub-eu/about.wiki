@@ -3,13 +3,7 @@
 ## Using the Workflow Hub website
 
 ### General structure of the generated RO-crate
-
-A zip file containing
-By default:
-
-
-
-
+A zip file containing:
 #### JSONLD
 JSONLD with machine readable metadata
 
@@ -19,10 +13,10 @@ HTML with human readable metadata
 #### Workflow file
 The workflow file itself if uploaded
 
-#### Diagram
+#### Diagram (optional)
 Diagram
-#### CWL abstract
-CWL abstract
 
+#### CWL abstract (optional)
+CWL abstract
 
 ## Making one offline yourself
