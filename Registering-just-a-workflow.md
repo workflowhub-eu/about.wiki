@@ -8,7 +8,7 @@ WorkflowHub allows the registration of workflows through **two options**, upload
 
 * Select "Local file"
 * Choose your local file
-* Specify the workflow type as "Galaxy"
+* Specify the workflow type
 * Click "Upload and save"
 
 [[images/upload-workflow.PNG]]
