@@ -10,7 +10,7 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 * [[Logging-in]]
 * [[How to join a project]]
 * [[How to find and retrieve workflow(s) from WorkflowHub]]
-* [[How to make a RO-crate]]
+* [[How to make a workflow RO-crate]]
 * [[How to register your workflow(s) in WorkflowHub]]
 
 ## Project resources
