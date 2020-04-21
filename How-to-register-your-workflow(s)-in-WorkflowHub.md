@@ -12,8 +12,6 @@ To create a workflow, you can either click on the "contribute" icon in the Workf
 
 [[images/ug_link_to_wf_upload.PNG|alt:welcome screen with links to workflow upload]]
 
-[[images/wh_menu_create.png|alt:creation menu]]
-
 
 ### Supported workflow types
 
