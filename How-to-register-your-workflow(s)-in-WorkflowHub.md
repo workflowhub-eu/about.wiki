@@ -24,7 +24,7 @@ Following workflow types are tested to work well with Workflow Hub
 
 It is also possible to upload workflows from another type (for ex. bash scripts), these will be recognized as unknown workflow type. Note that at this moment only for CWL workflows it is possible to automatically generate a diagram.
 
-### Uploading a workflow
+### Registring a workflow
 
 After clicking on the "Contribute" icon or selecting "Create" and then "Workflow" from the navigation menu bar, you have 3 options for registering your workflow:
 * [By registering an existing Workflow RO Crate](./Registering-an-existing-Workflow-RO-Crate)\
