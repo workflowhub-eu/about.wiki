@@ -14,7 +14,7 @@ The next page is basically a form to gather the necessary meta data that will be
 ### The fields:
 - **Title\***: This field is mandatory 
 
-- **Description**: In this field it is possible to write some documentation that will be showed on the workflow page 
+- **Description**: In this field it is possible to write some documentation that will be showed on the workflow page. 
 
 - **Projects\***: Every workflow registration is linked to one or more projects. If you can not select the correct project, please go to [Joining a project](./How-to-join-a-project).
 

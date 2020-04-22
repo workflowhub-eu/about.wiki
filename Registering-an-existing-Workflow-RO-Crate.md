@@ -1,5 +1,10 @@
-<--DRAFT-->
 
-This option allows you to upload an existing Workflow RO Crate .
+This option allows you to upload an existing Workflow RO Crate.
 
-The python package that allows you to create Workflow RO crates is at this moment under development and can be found in this [repo](https://github.com/ResearchObject/ro-crate-py).
+For more information on how to make a workflow RO-crate, please go to [How-to-make-a-workflow-RO-crate](./How-to-make-a-workflow-RO-crate)
+
+## Uploading the RO crate
+
+
+
+## Filling in the metadata

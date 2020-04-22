@@ -33,7 +33,7 @@ The next page is basically a form to gather the necessary meta data that will be
 ### The fields:
 - **Title\***: This field is mandatory 
 
-- **Description**: If a CWL abstract file is given, the description will be parsed automatically out of the `doc` attribute. 
+- **Description**: If a CWL (abstract) file is given, the description will be parsed automatically out of the `doc` attribute. In any other case this field can be used to write some documentation that will be showed on the workflow page
 
 - **Projects\***: Every workflow registration is linked to one or more projects. If you can not select the correct project, please go to [Joining a project](./How-to-join-a-project).
 
