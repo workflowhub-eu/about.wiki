@@ -5,6 +5,6 @@ For more information on how to make a workflow RO-crate, please go to [How-to-ma
 
 ## Uploading the RO crate
 
-
+[[images/upload-ROcrate.PNG]]
 
 ## Filling in the metadata

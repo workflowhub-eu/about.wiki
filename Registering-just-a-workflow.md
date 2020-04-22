@@ -1,6 +1,6 @@
 This option allows you to register a workflow in **two ways**, uploading or referencing. **Uploading** will store the workflow itself in the repository, whereas **referencing** will only link to it. There are benefits to both options, the first ensures that the workflow is still available even if the source disappears, the second links to a version which is always up to date with the latest modifications.
 
-## The main workflow file
+## Registering the  workflow file
 
 You can either upload a local file or give a remote URL that links towards a workflow file.
 
