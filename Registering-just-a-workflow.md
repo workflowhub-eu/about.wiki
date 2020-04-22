@@ -24,24 +24,21 @@ The next page is basically a form to gather the necessary meta data that will be
 
 - **Tags**: Choose an appropriate tag for your workflow. Please check if your tag is already available and use the existing one if so. If you make a new tag, keep it simple without capitals or spaces. For example all new covid-19 workflows will be tagged with `covid-19`.
 
-- **Creators**: This is an important section where all the people that where involved in making/publishing this workflow are listed. These creators will be added to the metadata in the RO-crate. More details can be found below.
+- **Creators**: This is an important section where all the people that where involved in making/publishing this workflow are listed. These creators will be added to the metadata in the RO-crate. 
+    <details>
+    <summary>3 sections are used to specify the contributors or creators of the workflow.</summary>
 
-    > 3 sections are used to specify the contributors or creators of the workflow.
-    > 
-    > 1. **So far you have specified the following creators**\
-    > This is by default filled in with *No creators*.
-    > 
-    > 2. **Please type creators into the box below - suggestions will be displayed as you type.**\
-    > If the creators or contributors to the workflow are registered in workflow hub, please use this field to search and select them.                   
-    > 
-    > 3. **If anyone not registered with WorkflowHub assisted creating this Workflow, you can specify them below.**\
-    > Use this field to fill in the remaining creators.
-    > 
-    > [[images/creators_metadata.PNG]]
-    >
-    > 
-
-
+        1. **So far you have specified the following creators**\
+        This is by default filled in with *No creators*.
+        
+        2. **Please type creators into the box below - suggestions will be displayed as you type.**\
+        If the creators or contributors to the workflow are registered in workflow hub, please use this field to search and select them.                   
+        
+        3. **If anyone not registered with WorkflowHub assisted creating this Workflow, you can specify them below.**\
+        Use this field to fill in the remaining creators.
+        
+        [[images/creators_metadata.PNG]]
+    </details>
 
 ## Check the uploaded workflow
 
