@@ -12,6 +12,9 @@ This project has a [Code of Conduct](https://github.com/workflowhub-eu/about/blo
 * [[How to find and retrieve workflow(s) from WorkflowHub]]
 * [[How to make a workflow RO-crate]]
 * [[How to register your workflow(s) in WorkflowHub]]
+  * [[Registering an existing Workflow RO Crate]]
+  * [[Registering a workflow with a diagram and abstract-CWL]]
+  * [[Registering just a workflow]]
 
 ## Project resources
 
