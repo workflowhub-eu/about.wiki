@@ -20,6 +20,6 @@ It is only possible to make a request once every 12 hours.
 If you wish to create and manage your own Projects, you will first need to create a Programme that they will fall under.
 * In the navigation menu bar, click "Create" and then "Programme"
 * Fill out the form to describe the Programme. The title is required and must be unique, other fields are optional but encouraged if you want your Programme to be accepted. Once it has been created you will also be able to change the logo picture. 
-* Click the Create button at the button of the form to create the Programme. After its creation and acceptance you will automatically become the default Programme Administrator.
-* Once either Accepted or Rejected you will be notified by email. This email will contain a link that you can follow to Accept or Reject the Programme - you need to be logged into SEEK to do this.
+* Click the Create button at the button of the form to create the Programme. Your request to create a Programme will be reviewed by the site administrators (as a spam prevention measure).
+* Once either Accepted or Rejected you will be notified by email. If your Programme was accepted, you will automatically become the default Programme Administrator.
 * As Programme Administrator, you can now go to "Create" and then select "Project". Fill in the form and then click on "Create" button at the end of the form.
